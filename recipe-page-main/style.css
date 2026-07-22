@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+}
+
+h1, h2 {
+  font-family: 'Young Serif', serif;
+}
+
+main{
+    background-color: hsl(30, 54%, 90%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.recipe-card{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    border: 1px solid  hsl(30, 54%, 90%);
+    width: 700px;
+}
+
+.card-img img{
+    width: 100%;
+    padding: 30px;
+
+}
+
+.card-info h2{
+    padding: 0px 30px;
+    color: hsl(24, 5%, 18%);
+}
+
+.card-info .p1{
+    color: hsl(30, 10%, 34%);
+    padding: 30px;
+    font-size: 0.7em;
+    font-weight: 400;
+}
+
+.prep-time{
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    border: 1px solid hsl(0, 0%, 100%);
+    margin: 30px;
+}
+
+.prep-time h3{
+    color: hsl(332, 51%, 32%);
+    font-size: 1.4em;
+    font-weight: 500;
+    padding: 0px 30px;
+    margin-bottom: 16px;
+}
+
+.prep-time ul{
+    color: hsl(24, 5%, 18%);
+    padding: 0px 60px;
+    font-size: 0.8em;
+    font-weight: 400;
+}
+
+.prep-time ul li{
+     padding: 0px 20px;
+    margin-bottom: 20px;
+   
+}
+
+section{
+    color: hsl(24, 5%, 18%);
+    padding: 30px;
+}
+
+section h2{
+    color: hsl(14, 45%, 36%);
+}
+
+.ingredients ul li{
+    padding: 0px 20px;
+    margin-bottom: 10px;
+}
+ul{
+    padding: 20px;
+}
+
+.instructions ol li{
+    padding: 0px 20px;
+    margin-bottom: 10px;
+    
+}
+
+ol{
+    padding: 20px;
+}
+
+hr{
+    color: hsl(30, 18%, 87%);
+}
+
+.nutrition .p2{
+    margin: 16px 0px;
+}
+
+.nutrition-table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.nutrition-table td {
+  padding: 12px 25px; 
+  border-bottom: 1px solid #e3e7d3;
+}
+
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+
+.nutrition-table .value {
+  color: hsl(14, 45%, 36%); 
+}

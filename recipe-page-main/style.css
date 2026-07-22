@@ -102,6 +102,12 @@ ol{
     padding: 20px;
 }
 
+ol li::marker,
+ul li::marker {
+  color: #854632; 
+  font-weight: bold;
+}
+
 hr{
     color: hsl(30, 18%, 87%);
 }

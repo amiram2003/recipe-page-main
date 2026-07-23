@@ -109,9 +109,11 @@ ul li::marker {
 }
 
 hr{
-    color: hsl(30, 18%, 87%);
+    border: none;
+    height: 1px;
+  background-color: #e3e7d3;
+  margin: 30px 0;
 }
-
 .nutrition .p2{
     margin: 16px 0px;
 }
